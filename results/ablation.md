@@ -31,4 +31,4 @@ Point estimate with 95% bootstrap CI (2000 resamples over test images; i.i.d.; t
 | cRT (decoupled) - fine-tune (tuned LR+WD) | -0.034 [-0.043, -0.025] | -0.031 [-0.045, -0.013] | 7.1e-13 |
 | cRT (decoupled) - fine-tune + balanced | +0.080 [+0.068, +0.093] | +0.093 [+0.071, +0.111] | 5.3e-37 |
 
-_Generated: git 7c70be3 | python 3.12.3 | numpy 2.4.4 | scipy 1.17.1 | sklearn 1.9.0 | torch 2.7.1+cu118 | timm 1.0.27 | seed 42 | n_boot 2000._
+_Generated: git 4ae6a85 | python 3.12.3 | numpy 2.4.4 | scipy 1.17.1 | sklearn 1.9.0 | torch 2.7.1+cu118 | timm 1.0.27 | seed 42 | n_boot 2000._

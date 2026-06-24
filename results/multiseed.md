@@ -9,4 +9,4 @@ Each seed **redraws the stratified split and reinitializes training**, so the sp
 | fine-tune + balanced | 42,123,7 | 0.633 +/- 0.009 | 0.506 +/- 0.015 |
 | fine-tune + logit-adjusted | 42,123,7 | 0.668 +/- 0.006 | 0.519 +/- 0.009 |
 
-_Generated: git 7c70be3 | python 3.12.3 | numpy 2.4.4 | scipy 1.17.1 | sklearn 1.9.0 | torch 2.7.1+cu118 | timm 1.0.27 | seeds 42,123,7._
+_Generated: git 4ae6a85 | python 3.12.3 | numpy 2.4.4 | scipy 1.17.1 | sklearn 1.9.0 | torch 2.7.1+cu118 | timm 1.0.27 | seeds 42,123,7._

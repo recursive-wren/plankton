@@ -15,4 +15,4 @@ Point estimate with 95% bootstrap CI (2000 resamples over test images; i.i.d.; t
 | fine-tune - frozen probe | +0.121 [+0.108, +0.135] | +0.104 [+0.085, +0.123] | 3.9e-73 |
 | fine-tune + balanced - fine-tune | -0.068 [-0.079, -0.055] | +0.018 [-0.004, +0.040] | 4e-29 |
 
-_Generated: git 7c70be3 | python 3.12.3 | numpy 2.4.4 | scipy 1.17.1 | sklearn 1.9.0 | torch 2.7.1+cu118 | timm 1.0.27 | seed 42 | n_boot 2000._
+_Generated: git 4ae6a85 | python 3.12.3 | numpy 2.4.4 | scipy 1.17.1 | sklearn 1.9.0 | torch 2.7.1+cu118 | timm 1.0.27 | seed 42 | n_boot 2000._
