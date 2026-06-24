@@ -1,0 +1,21 @@
+# data + run artifacts (regenerable; keep out of git)
+data/
+outputs/
+
+# checkpoints
+*.pth
+
+# virtualenv (a local Pascal cu118 env; create your own, see README)
+.venv/
+.venv
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# os
+.DS_Store

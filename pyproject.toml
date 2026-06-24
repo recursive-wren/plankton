@@ -1,0 +1,16 @@
+# Python version + tool config. Runtime dependencies live in requirements.txt (the Makefile
+# installs from it); torch/torchvision are installed separately (Pascal cu118 build, see README).
+[project]
+name = "plankton-ablation"
+version = "0.1.0"
+description = "Fine-tuning ablation on the Data Science Bowl 2015 plankton dataset"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+extend-select = ["I", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

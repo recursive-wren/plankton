@@ -1,0 +1,15 @@
+# Light extras, pinned to the versions these results were produced with.
+# PyTorch + torchvision are intentionally NOT listed here: a Pascal-friendly (GTX 1080 / sm_61)
+# CUDA 11.8 build (torch==2.7.1+cu118, torchvision==0.22.1+cu118) must be installed FIRST, from
+# the cu118 index (see README). `timm` depends on torch; if torch is absent, installing this file
+# would drag a fresh (non-Pascal) torch from PyPI -- install the cu118 build first.
+timm==1.0.27
+scikit-learn==1.9.0
+scipy==1.17.1
+numpy==2.4.4
+pillow==12.2.0
+matplotlib==3.11.0
+tqdm==4.68.2
+
+# tests (dev): run `pytest tests/`
+pytest==9.1.1
